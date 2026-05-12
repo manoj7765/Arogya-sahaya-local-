@@ -1,0 +1,106 @@
+Arogya-Sahaya Local - Kotlin Android Project Documentation
+
+PROJECT LOCATION
+C:\Users\admin\Documents\Codex\2026-05-07\files-mentioned-by-the-user-whatsapp\ArogyaSahayaLocal_FINAL_CORRECTED
+
+APP PURPOSE
+Arogya-Sahaya Local is a local healthcare companion app for rural and elderly users.
+It helps users save medical profile details, medicine reminders, ASHA camp dates,
+daily vital logs, and SOS emergency contact simulation.
+
+TECHNOLOGY USED
+1. Kotlin
+2. Android Studio
+3. Room Database
+4. AlarmManager
+5. NotificationManager
+6. MPAndroidChart
+7. Repository Pattern
+
+MAIN FEATURES
+1. Medical Profile
+   - Saves patient name, age, chronic conditions, and emergency contact.
+
+2. Pill Reminder
+   - Adds medicine name, dosage, and reminder time.
+   - Uses AlarmManager to trigger reminder notifications.
+   - Lets the user mark each medicine as Taken or Missed.
+   - Stores medicine intake history locally.
+
+3. ASHA Connect
+   - Shows simulated local health camp dates.
+   - Data is stored locally in Room DB.
+
+4. Vital Log
+   - Saves systolic BP, diastolic BP, heart rate, and glucose.
+   - Shows a 7-day trend graph.
+
+5. Emergency Mode
+   - Large SOS button.
+   - Simulates emergency alert to saved contact number.
+
+IMPORTANT FILES
+1. Main UI:
+   app\src\main\java\com\example\arogyasahayalocal\MainActivity.kt
+
+2. Database:
+   app\src\main\java\com\example\arogyasahayalocal\data\AppDatabase.kt
+
+3. Repository:
+   app\src\main\java\com\example\arogyasahayalocal\data\AppRepository.kt
+
+4. Reminder Scheduler:
+   app\src\main\java\com\example\arogyasahayalocal\util\ReminderScheduler.kt
+
+5. Notification Receiver:
+   app\src\main\java\com\example\arogyasahayalocal\receivers\ReminderReceiver.kt
+
+6. App Permissions:
+   app\src\main\AndroidManifest.xml
+
+7. Medicine Intake History:
+   app\src\main\java\com\example\arogyasahayalocal\data\entity\MedicineIntakeHistory.kt
+   app\src\main\java\com\example\arogyasahayalocal\data\dao\MedicineIntakeHistoryDao.kt
+
+HOW TO RUN IN ANDROID STUDIO
+1. Open Android Studio.
+2. Click File > Open.
+3. Select this folder:
+   C:\Users\admin\Documents\Codex\2026-05-07\files-mentioned-by-the-user-whatsapp
+4. Wait for Gradle Sync to complete.
+5. Connect mobile phone with USB debugging enabled, or start emulator.
+6. Click Run.
+7. Allow notification permission.
+8. Allow exact alarm permission if the phone asks.
+
+HOW TO TEST
+1. Profile:
+   Enter sample user details and save.
+   Close and reopen app. Data should remain.
+
+2. Pill Reminder:
+   Add medicine details and a reminder time.
+   Reminder should appear in active reminder list.
+   Tap Taken or Missed.
+   Medicine intake history should update below the active reminders.
+
+3. Notification:
+   Set reminder time close to current phone time.
+   Wait until that time. Notification should appear.
+
+4. ASHA:
+   Open ASHA tab. Health camp data should be visible.
+
+5. Vitals:
+   Add BP and heart rate values.
+   Recent entries and graph should update.
+
+6. SOS:
+   Save emergency contact in Profile.
+   Open SOS tab and press SOS.
+   App should show simulated alert message.
+
+BUILD STATUS
+The debug build was tested successfully.
+APK path:
+app\build\outputs\apk\debug\app-debug.apk

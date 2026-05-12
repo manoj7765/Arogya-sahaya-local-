@@ -1,0 +1,19 @@
+<resources>
+    <color name="screen_background">#F3F6F2</color>
+    <color name="ink">#111827</color>
+    <color name="muted_ink">#53605A</color>
+    <color name="primary">#146C53</color>
+    <color name="primary_dark">#062E25</color>
+    <color name="primary_soft">#E7F3EC</color>
+    <color name="accent">#B7791F</color>
+    <color name="accent_dark">#8A5A12</color>
+    <color name="accent_soft">#FFF4D7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_warm">#FFFCF4</color>
+    <color name="surface_stroke">#DCE7DF</color>
+    <color name="success">#0F7A4F</color>
+    <color name="success_soft">#E4F7EE</color>
+    <color name="danger">#B91C1C</color>
+    <color name="danger_dark">#7F1D1D</color>
+    <color name="danger_soft">#FDECEC</color>
+</resources>
